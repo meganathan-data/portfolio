@@ -35,12 +35,14 @@
     font-family: var(--font-body);
     background-color: var(--color-bg);
     color: var(--color-text-dim);
+    overflow-x: hidden;
   }
   
   body {
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     overflow-x: hidden;
+    width: 100%;
   }
   
   p {
@@ -61,15 +63,16 @@
   
   /* Utility Classes */
   .container {
+    width: 100%;
     max-width: 1200px;
     margin: 0 auto;
-    padding: 0 2rem;
+    padding: 0 1.25rem;
   }
   
   /* Background Blob Animations (The "background processing styles") */
   .maze-background {
       position: fixed;
-      top: 0; left: 0; width: 100vw; height: 100vh;
+      top: 0; left: 0; width: 100%; height: 100vh;
       z-index: -10;
       overflow: hidden;
       background-color: #FAFAFB;
@@ -118,12 +121,12 @@
   .text-base { font-size: 1.125rem; }
   .text-lg { font-size: 1.25rem; }
   .heading-hero {
-      font-size: clamp(3.5rem, 8vw, 5.5rem);
+      font-size: clamp(2.25rem, 8vw, 5.5rem);
       line-height: 1.05;
       letter-spacing: -0.03em;
   }
   .heading-section {
-      font-size: clamp(2.5rem, 5vw, 3.5rem);
+      font-size: clamp(1.8rem, 5vw, 3.5rem);
       line-height: 1.1;
       letter-spacing: -0.02em;
   }
@@ -140,14 +143,15 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      padding: 1rem 2.5rem;
+      padding: 0.875rem 2rem;
       background-color: var(--color-text);
       color: #FFFFFF;
       border-radius: 9999px;
       font-weight: 600;
-      font-size: 1.125rem;
+      font-size: 1rem;
       transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
       box-shadow: 0 10px 25px -5px rgba(17, 24, 39, 0.2);
+      text-align: center;
   }
   .btn-primary:hover {
       transform: translateY(-4px);
@@ -159,15 +163,16 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      padding: 1rem 2.5rem;
+      padding: 0.875rem 2rem;
       background-color: #FFFFFF;
       color: var(--color-text);
       border-radius: 9999px;
       font-weight: 600;
-      font-size: 1.125rem;
+      font-size: 1rem;
       border: 1px solid var(--color-border);
       transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
       box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+      text-align: center;
   }
   .btn-secondary:hover {
       transform: translateY(-4px);
@@ -224,7 +229,7 @@
       align-items: center;
       max-width: 1400px;
       margin: 0 auto;
-      padding: 0 2rem;
+      padding: 0 1.25rem;
   }
   .nav-links {
       display: flex;
